@@ -37,4 +37,4 @@ SRC/
 
 ## Example Map
 
-![Virginia Bird Biodiversity Hotspots](images/virginia-hotspots-map.png)
+![Virginia Bird Biodiversity Hotspots](Image/virginia-hotspots-map.png)
